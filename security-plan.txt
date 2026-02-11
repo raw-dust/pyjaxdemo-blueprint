@@ -1,0 +1,5 @@
+# Security System Plan
+- Front door camera
+- Motion sensors in hallways  
+- Smart locks on all entrances
+- Security panel in master bedroom
